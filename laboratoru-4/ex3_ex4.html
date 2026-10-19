@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de cumpărături</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <a class="inapoi" href="index.html">← Înapoi la laborator</a>
+    <header>
+      <h1>Lista de cumpărături</h1>
+      <p class="subtitlu">Exercițiile 3 și 4 – push(), unshift(), shift(), pop()</p>
+    </header>
+
+    <section class="card">
+      <h2>Adaugă un produs</h2>
+      <div class="rand">
+        <input type="text" id="produs" placeholder="De exemplu: Mere" autocomplete="off">
+        <button id="btnSfarsit">Adaugă la sfârșit</button>
+        <button id="btnInceput">Adaugă la început</button>
+      </div>
+      <p class="mesaj" id="mesaj"></p>
+    </section>
+
+    <section class="card">
+      <h2>Șterge un produs</h2>
+      <div class="rand">
+        <button class="pericol" id="btnStergePrimul">Șterge primul</button>
+        <button class="pericol" id="btnStergeUltimul">Șterge ultimul</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Lista</h2>
+      <div id="lista"></div>
+    </section>
+  </div>
+
+  <script src="ex3_ex4.js"></script>
+</body>
+</html>

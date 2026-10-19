@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalog electronic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <a class="inapoi" href="index.html">← Înapoi la laborator</a>
+    <header>
+      <h1>CATALOG ELECTRONIC</h1>
+      <p class="subtitlu">Exercițiul 5 – listă de obiecte: forEach(), push(), find(), splice(), length</p>
+    </header>
+
+    <section class="card">
+      <h2>Adaugă elev</h2>
+      <div class="formular">
+        <label for="nume">Nume:</label>
+        <input type="text" id="nume" placeholder="Nume Prenume" autocomplete="off">
+
+        <label for="varsta">Vârsta:</label>
+        <input type="number" id="varsta" min="5" max="100" placeholder="17">
+
+        <label for="nota">Nota:</label>
+        <input type="number" id="nota" min="1" max="10" step="1" placeholder="1–10">
+
+        <button id="btnAdauga">Adaugă elev</button>
+      </div>
+      <p class="mesaj" id="mesajAdauga"></p>
+    </section>
+
+    <section class="card">
+      <h2>Șterge elev</h2>
+      <div class="rand">
+        <label for="numeSters">Numele elevului:</label>
+        <input type="text" id="numeSters" placeholder="Popescu Ana" autocomplete="off">
+        <button class="pericol" id="btnSterge">Șterge elev</button>
+      </div>
+      <p class="mesaj" id="mesajSterge"></p>
+    </section>
+
+    <section class="card">
+      <h2>Caută elev</h2>
+      <div class="rand">
+        <label for="numeCautat">Caută elev:</label>
+        <input type="text" id="numeCautat" placeholder="Rusu Mihai" autocomplete="off">
+        <button class="secundar" id="btnCauta">Caută</button>
+      </div>
+      <div class="rezultat-cautare" id="rezultatCautare"></div>
+    </section>
+
+    <section class="card">
+      <span class="numar-elevi" id="numarElevi"></span>
+      <ol class="catalog" id="catalog"></ol>
+    </section>
+  </div>
+
+  <script src="ex5.js"></script>
+</body>
+</html>
