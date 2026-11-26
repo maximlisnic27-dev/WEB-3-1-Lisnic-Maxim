@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de studenți</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Gestionarea listei de studenți</h1>
+  <p>Număr de studenți: <strong id="numar">0</strong></p>
+
+  <form id="formular" class="panou" novalidate>
+    <input id="nume" placeholder="Nume și prenume" aria-label="Nume și prenume">
+    <input id="grupa" placeholder="Grupa (ex: SI-231)" aria-label="Grupa">
+    <input id="varsta" type="number" min="14" max="100" step="1" placeholder="Vârsta" aria-label="Vârsta">
+    <input id="specialitate" placeholder="Specialitatea" aria-label="Specialitatea">
+    <select id="avatar" aria-label="Avatar">
+      <option value="">Alege avatarul</option>
+      <option>👩‍💻</option>
+      <option>👨‍💻</option>
+      <option>👩‍🎓</option>
+      <option>👨‍🎓</option>
+    </select>
+    <button type="submit">Adaugă student</button>
+    <p id="eroare" role="alert"></p>
+  </form>
+
+  <section class="panou">
+    <div class="grup" data-prop="justifyContent">
+      <span>justify-content:</span>
+      <button class="activ">flex-start</button>
+      <button>center</button>
+      <button>flex-end</button>
+      <button>space-between</button>
+      <button>space-around</button>
+      <button>space-evenly</button>
+    </div>
+    <div class="grup" data-prop="alignItems">
+      <span>align-items:</span>
+      <button class="activ">stretch</button>
+      <button>flex-start</button>
+      <button>center</button>
+      <button>flex-end</button>
+      <button>baseline</button>
+    </div>
+    <div class="grup" data-prop="flexWrap">
+      <span>flex-wrap:</span>
+      <button class="activ">wrap</button>
+      <button>nowrap</button>
+    </div>
+    <div class="grup">
+      <label for="gap">gap: <output id="valoareGap">16px</output></label>
+      <input id="gap" type="range" min="0" max="60" value="16">
+    </div>
+  </section>
+
+  <main id="lista"></main>
+
+  <script src="script.js"></script>
+</body>
+</html>
